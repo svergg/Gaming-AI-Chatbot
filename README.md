@@ -1,0 +1,1 @@
+text.com: aligned=marked; start_len=1; end_len=s
